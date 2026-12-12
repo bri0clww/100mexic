@@ -62,7 +62,7 @@
         <div class="configuracion__resumen-banco">
           <span>Preguntas disponibles en selección: <strong id="resumen-banco-activo">0</strong></span>
           <button type="button" class="boton boton--tenue boton--chico" data-accion="abrirBanco">
-            ✏️ Agregar / Editar preguntas
+             Agregar / Editar preguntas
           </button>
         </div>
 
@@ -89,7 +89,7 @@
               <span class="equipo-control__tecla">Tecla A</span>
             </div>
             <div id="puntos-0" class="equipo-control__puntos">0</div>
-            <button id="buzzer-0" class="boton-buzzer" data-accion="buzzer" data-equipo="0">🔔 Dar turno</button>
+            <button id="buzzer-0" class="boton-buzzer" data-accion="buzzer" data-equipo="0"> Dar turno</button>
             <div class="fila">
               <button class="boton boton--chico" data-accion="puntos" data-equipo="0" data-signo="1">+ Sumar</button>
               <button class="boton boton--chico boton--rojo" data-accion="puntos" data-equipo="0" data-signo="-1">− Restar</button>
@@ -102,7 +102,7 @@
               <span class="equipo-control__tecla">Tecla L</span>
             </div>
             <div id="puntos-1" class="equipo-control__puntos">0</div>
-            <button id="buzzer-1" class="boton-buzzer" data-accion="buzzer" data-equipo="1">🔔 Dar turno</button>
+            <button id="buzzer-1" class="boton-buzzer" data-accion="buzzer" data-equipo="1"> Dar turno</button>
             <div class="fila">
               <button class="boton boton--chico" data-accion="puntos" data-equipo="1" data-signo="1">+ Sumar</button>
               <button class="boton boton--chico boton--rojo" data-accion="puntos" data-equipo="1" data-signo="-1">− Restar</button>
@@ -191,8 +191,8 @@
             <button id="boton-efectos" class="boton boton--tenue boton--chico" data-accion="alternarEfectos"></button>
           </div>
           <div class="fila separador">
-            <button class="boton boton--tenue boton--chico" data-accion="sonarEfecto" data-efecto="aplausos">👏 Aplausos</button>
-            <button class="boton boton--tenue boton--chico" data-accion="sonarEfecto" data-efecto="redoble">🥁 Redoble</button>
+            <button class="boton boton--tenue boton--chico" data-accion="sonarEfecto" data-efecto="aplausos"> Aplausos</button>
+            <button class="boton boton--tenue boton--chico" data-accion="sonarEfecto" data-efecto="redoble"> Redoble</button>
           </div>
           <label class="etiqueta separador" for="volumen">Volumen general</label>
           <input id="volumen" type="range" min="0" max="100" value="35" style="width: 100%">
@@ -249,7 +249,7 @@
     <!-- ============ 4. Fin ============ -->
     <section id="vista-fin" class="vista">
       <div class="panel configuracion">
-        <h2>🏆 ¡Fin del concurso!</h2>
+        <h2> ¡Fin del concurso!</h2>
         <p id="resumen-fin" class="texto-suave"></p>
         <button class="boton boton--grande" data-accion="nuevaPartida">Nueva partida</button>
       </div>
@@ -271,13 +271,13 @@
 
       <div class="modal__pestanas">
         <button id="tab-lista" class="pestana activa" data-accion="cambiarTabBanco" data-tab="lista">
-          📋 Mis preguntas (<span id="tab-contador">0</span>)
+           Mis preguntas (<span id="tab-contador">0</span>)
         </button>
         <button id="tab-formulario" class="pestana" data-accion="cambiarTabBanco" data-tab="formulario">
-          ➕ <span id="tab-texto-form">Nueva pregunta</span>
+           <span id="tab-texto-form">Nueva pregunta</span>
         </button>
         <button id="tab-importar" class="pestana" data-accion="cambiarTabBanco" data-tab="importar">
-          ⇄ Importar / Exportar
+           Importar / Exportar
         </button>
       </div>
 
@@ -319,7 +319,7 @@
             <span class="etiqueta">Respuestas (de mayor a menor popularidad)</span>
             <div class="form-respuestas__acciones">
               <span id="suma-puntos-form" class="chip-suma">Suma: 100 pts</span>
-              <button type="button" class="boton boton--tenue boton--chico" data-accion="autoAjustarPuntos">⚖️ Ajustar a 100 pts</button>
+              <button type="button" class="boton boton--tenue boton--chico" data-accion="autoAjustarPuntos"> Ajustar a 100 pts</button>
               <button type="button" class="boton boton--azul boton--chico" data-accion="agregarFilaRespuesta">+ Fila</button>
             </div>
           </div>
@@ -353,7 +353,7 @@
         </div>
 
         <div class="tarjeta-importar separador">
-          <h3>⚡ Carga rápida por texto</h3>
+          <h3> Carga rápida por texto</h3>
           <p class="texto-suave">
             Escribe o pega preguntas con el formato: <code>Categoría | Pregunta | Respuesta1:35, Respuesta2:25, Respuesta3:20, Respuesta4:20</code> (una pregunta por línea).
           </p>
